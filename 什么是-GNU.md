@@ -1,8 +1,7 @@
-GNU 工程
+**GNU 工程  Richard Stallman**
 
-Richard Stallman
+_最初发表在 "Open Sources" 这本书_
 
-最初发表在 "Open Sources" 这本书
 
 # 第一个软件共享社团
 
